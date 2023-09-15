@@ -7,5 +7,9 @@ Integrantes del Grupo 4:
 * **Tutor**: Felipe Marquez
 
 
-## Wiki
-Puede acceder a la Wiki mediante el siguiente [enlace](
+##  Wiki
+Puede acceder a la Wiki mediante el siguiente [enlace](https://github.com/Kropmunoz/INF236_2023-2_GRUPO-4/wiki)
+
+
+##  Videos
+* [Video presentación 1](https://youtu.be/2B172encr78)
